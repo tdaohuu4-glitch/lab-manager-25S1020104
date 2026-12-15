@@ -42,7 +42,8 @@ def xem_dang_muon():
             print(f"Số ngày mượn: {tb['so_ngay']}")
             print("--------------------")
             dem += 1
-
+        if dem == 0:
+    print("Hiện không có thiết bị nào đang được mượn.")
     print(f"Tổng số thiết bị đang được mượn: {dem}")
     return dem
 
