@@ -28,7 +28,23 @@ def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
 
 
 def xem_dang_muon():
-    pass
+    """
+    In danh sách thiết bị đang được mượn
+    và trả về số lượng thiết bị.
+    """
+    dem = 0
+
+    for tb in thiet_bi:
+        if tb["nguoi_muon"] is not None:
+            print(f"Mã thiết bị: {tb['ma']}")
+            print(f"Tên thiết bị: {tb['ten']}")
+            print(f"Người mượn: {tb['nguoi_muon']}")
+            print(f"Số ngày mượn: {tb['so_ngay']}")
+            print("--------------------")
+            dem += 1
+
+    print(f"Tổng số thiết bị đang được mượn: {dem}")
+    return dem
 
 
 def tra_thiet_bi(ma_tb, so_ngay_giu):
